@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    background: #fff;
+    color:#333;
+    line-height:1.6;
+}
+
+header,footer {
+    background: #f4f4f4;
+    padding: 20px;
+
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position:sticky;
+    top:0;
+    z-index: 1000;
+
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+nav ul{
+    display:flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color:#333;
+}
+
+.toggle-mode{
+    cursor:pointer;
+}
+
+
+#home, #about, #skills, #certifications, #projects, #contact{
+    
+    padding: 60px 20px;
+    
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    background: url('images/P2.jpg') center/cover no-repeat;
+    border-radius: 50%;
+    margin: 20px auto;
+    transition: transform 0.5s ease-in-out;
+}
+
+.profile-pic:hover {
+    transform: scale(1.1);
+}
+
+.social-icons a {
+    margin: 0 10px;
+    color: #333;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+.social-icons a:hover {
+    color: #007bff;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+#about {
+    padding: 60px 20px;
+    background: #f9f9f9;
+}
+
+.about-content, .skills, .cert-cards, .project-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.about-img {
+    width: 200px;
+    height: 200px;
+    background: url('images/P1.jpg') center/cover no-repeat; 
+    border-radius: 10px;
+}
+
+.skill {
+    width:300px;
+}
+
+.bar{
+    height: 10px;
+    background: #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.bar.html { 
+    width: 90%;
+    background: #e44d26;
+    }
+.bar.css { width: 80%; background: #264de4; }
+.bar.js { width: 75%; background: #f0db4f; }
+.bar.react { width: 70%; background: #61dafb; }
+
+.cert-card, .project-card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width:250px;
+    border-radius:10px;
+    text-align:center;
+    transition:transform 0.3s ease;
+    background: #117584;
+}
+
+.cert-card:hover, .project-card:hover {
+    transform: scale(1.05);
+}
+
+
+form {
+    display:flex;
+    flex-direction: column;
+    max-width:400px;
+    margin:auto;
+    gap: 15px;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.footer-buttons a {
+    margin: 10px;
+}
+ 
