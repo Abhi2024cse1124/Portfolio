@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel = "stylesheet" href="media.css">
 
+
 </head>
 <body>
     <!--Header-->
@@ -18,7 +19,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#services">Services</a></li>
+                <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -27,32 +28,33 @@
 
 
     <!--Home Section-->
+    <div class="hero-wrapper">
     <section id="home">
         <h1>Abhishek Choudhary</h1>
-        <p>Hey! Developer Community - I'm a Full Stack Developer.</p>
+        <p>MERN Stack Developer | Turning Ideas into Interactive Web Apps</p>
     <!-- <img src="images/P2.jpg" alt="My Profile"class="profile-pic"/> -->
         <div class="profile-pic"></div>
         <div class="social-icons">
-            <a href="#"><i class="fab fa-github"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Abhi2024cse1124" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/abhishekchoudhary4809" target="blank"><i class="fab fa-linkedin"></i></a>
             <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-youtube"></i></a>
         </div> 
-        <a href="#" class="btn">Download Resume</a>
+        <!-- <a href="#" class="btn">Download Resume</a> -->
+        <button id="download-resume">Download Resume</button>
     </section>
 
     <!--About Section-->
     <section id = "about">
-        <h2>About Me</h2>
+        <h2 class="heading">About Me</h2>
         <div class="about-content">
         <!-- <img src="images/P1.jpg" alt="About image" class="about-img"/> -->
         <div class="about-img"></div>
             <div class="about-text">
-                <p>I am a passionate web developer with a keen interest in creating dynamic and responsive websites using modern web technologies.</p>
-                <a href="#" class="btn">Read More</a>
+                <p>I am a Full Stack Developer specializing in the MERN stack, with practical experience in building scalable web applications, RESTful APIs, and responsive user interfaces. Skilled in both frontend and backend development, I have worked on projects that combine performance, usability, and clean design. My strengths include problem-solving, writing efficient and maintainable code, and adapting quickly to new technologies. Beyond technical skills, I value collaboration, teamwork, and clear communication, which help me contribute effectively in dynamic environments. I am eager to apply my expertise to impactful software projects, gain exposure to real-world challenges, and continuously grow as a versatile and forward-thinking developer..</p>
             </div>
         </div>
     </section>
+    </div>
 
     <!--Skills Section-->
 
@@ -61,8 +63,16 @@
         <div class="skills">
             <div class="skill"><span>HTML</span><div class="bar html"></div></div>
             <div class="skill"><span>CSS</span><div class="bar css"></div></div>
+            <div class="skill"><span>Tailwind CSS</span><div class="bar tailwind css"></div></div>
             <div class="skill"><span>Javascript</span><div class="bar js"></div></div>
             <div class="skill"><span>React</span><div class="bar react"></div></div>
+            <div class="skill"><span>Node.js</span><div class="bar nodejs"></div></div>
+            <div class="skill"><span>Express</span><div class="bar express"></div></div>
+            <div class="skill"><span>Mongodb</span><div class="bar mongodb"></div></div>
+            <div class="skill"><span>AWS</span><div class="bar aws"></div></div>
+            <div class="skill"><span>Leadership</span><div class="bar leadership"></div></div>
+            <div class="skill"><span>Team Work</span><div class="bar teamwork"></div></div>
+            <div class="skill"><span>Effective Communication</span><div class="bar effectivecommunication"></div></div>
         </div>
     </section>
 
@@ -73,19 +83,24 @@
         <h2>Certifications</h2>
         <div class="cert-cards">
             <div class="cert-card">
-                <h3>HTML & CSS</h3>
-                <p>Completed on Coursera</p>
-                <a href="certificate1.pdf" class="btn" target ="_blank">View Certificate</a>
+                <h3>MERN Full Stack Developer</h3>
+                <p>Internshala - August 2025</p>
+                <a href="certificates/Backend.pdf" class="btn" target ="_blank">View Certificate</a>
             </div>
             <div class="cert-card">
-                <h3>Javascript</h3>
-                <p>Completed on Udemy</p>
-                <a href="certificate2.pdf" class="btn" target="_blank">View Certificate</a>
+                <h3>Git And GitHub</h3>
+                <p>Internshala - May 2025</p>
+                <a href="certificates/Git and GitHub.pdf" class="btn" target ="_blank">View Certificate</a>
             </div>
             <div class="cert-card">
                 <h3>AWS Cloud Practitioner</h3>
-                <p>Completed on AWS</p>
-                <a href="certificate3.pdf" class="btn" target="_blank">View Certificate</a>
+                <p>Amazon Web Services - July 2023</p>
+                <a href="certificates/Aws.pdf" class="btn" target="_blank">View Certificate</a>
+            </div>
+            <div class="cert-card">
+                <h3>Web Development Training</h3>
+                <p>Acmegrade - December 2022</p>
+                <a href="certificates/Web Development.pdf" class="btn" target="_blank">View Certificate</a>
             </div>
         </div>
     </section>
@@ -94,22 +109,53 @@
     <section id = "projects">
         <h2>My projects</h2>
         <div class="project-cards">
-            <div class="project-card">Project 1</div>
-            <div class="project-card">Project 2</div>
-            <div class="project-card">Project 3</div>
-            <div class="project-card">Project 4</div>
-            <div class="project-card">Project 5</div>
-            <div class="project-card">Project 6</div>
-            <div class="project-card">Project 7</div>
+            <div class="project-card">
+            <h3>Youtube Clone</h3>
+                <button onclick="showProject(
+                    'Youtube Clone',
+                    'A video streaming platform built with React, Node.js, Express, MongoDB',
+                    'https://github.com/Abhi2024cse1124/Youtube-Clone'
+                )">View Project</button>
+            </div>
+            <div class="project-card">
+                <h3>ShoppyGlobe E-commerce Application</h3>
+                <button onclick="showProject(
+                'ShoppyGlobe E-commerce',
+                'An online store built with React, Tailwind CSS, and Firebase',
+                'https://github.com/Abhi2024cse1124/ShoppyGlobe'
+                )">View Project</button>
+            </div>
+            <div class="project-card">
+                <h3>Weather Forecast Application</h3>
+                <button onclick="showProject(
+                'Weather Forecast App',
+                'Weather forecast application using HTML, CSS, JS and OpenWeather API',
+                'https://github.com/Abhi2024cse1124/WEATHER-FORECAST-APPLICATION'
+            )">View Project</button>
+
+            </div>
         </div>
     </section>
+
+
+
+<!-- Modal -->
+
+<div id="projectModal" class="modal">
+<div class="modal-content">
+<span class="close-btn" onclick="closeModal()">&times;</span>
+<h2 id="modalTitle"></h2>
+<p id="modalDesc"></p>
+<button id="modalBtn" class="github-btn">Go to GitHub</button>
+</div>
+</div>
 
 
     <!--Contact Section-->
     
     <section id = "contact">
         <h2>Contact Me</h2>
-        <form>
+        <form class="contact-row">
             <input type="text" placeholder="Your Name" required>
             <input type ="email" placeholder="Your Email" required>
             <textarea placeholder="Your Message" required></textarea>
@@ -129,5 +175,9 @@
         </div>
     </footer>
 
+
+
+<script src="script.js"></script>
+
 </body>
-</html>
+</html> 
